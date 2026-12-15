@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN" data-edition="xiaotao">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbf9f5">
+  <title>小桃 · Xiaotao</title>
+  <meta name="description" content="你好，我是小桃。一名内 E 外 I 的学生，还在慢慢认识自己。这里有我的作品、摄影选集、随笔和音乐小屋。">
+  <link rel="icon" type="image/svg+xml" href="assets/flower.svg">
+  <link rel="preload" href="assets/fonts/tao-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/app/pages.css">
+  <link rel="stylesheet" href="assets/app/album.css">
+  <link rel="stylesheet" href="assets/app/journal.css">
+  <link rel="stylesheet" href="assets/app/studio.css">
+  <link rel="stylesheet" href="assets/app/desk.css">
+  <link rel="stylesheet" href="assets/app/extras.css">
+  <link rel="stylesheet" href="assets/app/books.css">
+  <script>try { const edition=document.documentElement.dataset.edition; if (JSON.parse(localStorage.getItem(edition?'tao-show-'+edition+'-theme':'tao-theme')) === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}</script>
+  <script src="assets/app/core.js" defer></script>
+  <script src="assets/app/photos.js" defer></script>
+  <script src="assets/app/content.js" defer></script>
+  <script src="assets/app/stories.js" defer></script>
+  <script src="assets/app/home.js" defer></script>
+  <script src="assets/app/gallery.js" defer></script>
+  <script src="assets/app/books.js" defer></script>
+  <script src="assets/app/notes.js" defer></script>
+  <script src="assets/app/profile.js" defer></script>
+  <script src="assets/app/music.js" defer></script>
+  <script src="assets/app/studio.js" defer></script>
+  <script src="assets/app/postcard.js" defer></script>
+  <script src="assets/app/watch.js" defer></script>
+  <script src="main.js" defer></script>
+  <script>window.TAO_PUBLIC={key:"xiaotao",items:[]};</script>
+</head>
+<body>
+  <svg width="0" height="0" class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow-up-right" viewBox="0 0 24 24">
+      <path d="M5.5 18.5 18 6M6 6h12v12"/>
+    </symbol>
+    <symbol id="arrow-down" viewBox="0 0 24 24">
+      <path d="M12 3v17M5 13l7 7 7-7"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.26.8-.57v-2.18c-3.26.71-3.94-1.38-3.94-1.38-.53-1.35-1.3-1.71-1.3-1.71-1.05-.72.08-.71.08-.71 1.16.08 1.79 1.2 1.79 1.2 1.04 1.8 2.73 1.28 3.39.98.1-.76.41-1.28.74-1.57-2.6-.3-5.33-1.3-5.33-5.78 0-1.28.46-2.33 1.21-3.15-.12-.3-.53-1.48.12-3.1 0 0 .98-.31 3.22 1.2a11.15 11.15 0 0 1 5.86 0c2.24-1.51 3.22-1.2 3.22-1.2.65 1.62.24 2.8.12 3.1.75.82 1.2 1.87 1.2 3.15 0 4.49-2.73 5.48-5.34 5.77.43.36.8 1.07.8 2.17v3.21c0 .32.21.68.81.57A11.7 11.7 0 0 0 12 .6Z"/>
+    </symbol>
+  </svg>
+
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="header">
+    <div class="frame bar">
+      <a class="brand" href="#home" aria-label="小桃 · 回到首页">
+        <img src="assets/flower.svg" width="31" height="31" alt="">
+        <span lang="en">Xiaotao</span>
+      </a>
+      <nav aria-label="主导航" id="nav">
+        <a href="#home" aria-current="page">首页</a>
+        <a href="#work">作品</a>
+        <a href="#gallery">相册</a>
+        <a href="#journal">随笔</a>
+        <a href="#studio">小屋</a>
+        <a href="#about">关于我</a>
+      </nav>
+      <div class="sound-wrap" hidden>
+        <button class="bare header-search" type="button" data-act="search" aria-label="搜索全站" title="搜索全站 (Ctrl + K)"></button>
+        <button class="sound" type="button" data-act="dock" aria-expanded="false" aria-label="音乐播放器" aria-controls="player-dock" title="音乐播放器">
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        </button>
+        <button class="bare mobile-menu" type="button" data-act="menu" aria-label="打开导航菜单" aria-haspopup="dialog"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript>请启用 JavaScript 浏览全部页面。也可以直接访问 <a href="https://github.com/xiaoxuanaichitao">小桃的 GitHub 主页</a>。</noscript>
+    <section class="home" id="home" aria-labelledby="name">
+      <div class="frame cover">
+        <div class="intro">
+          <p class="hello">你好，我是</p>
+          <h1 id="name">小桃<span aria-hidden="true">。</span></h1>
+          <p class="lead"><span>一名内 <i lang="en">E</i> 外 <i lang="en">I</i> 的学生，</span><wbr><span>还在慢慢认识自己。</span></p>
+          <div class="intro-actions">
+            <a class="read-on" href="#about">认识我
+              <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg>
+            </a>
+            <a class="profile" href="https://github.com/xiaoxuanaichitao" target="_blank" rel="noopener noreferrer" aria-label="小桃的 GitHub 主页（新标签页打开）">
+              <svg class="icon gh" aria-hidden="true"><use href="#github"/></svg>
+              GitHub
+              <svg class="icon external" aria-hidden="true"><use href="#arrow-up-right"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="botanical" aria-hidden="true">
+        <img class="spray" src="assets/art/peach.webp" fetchpriority="high" width="1440" height="1300" alt="">
+        <img class="petal petal-a" src="assets/art/petal.svg" width="26" height="18" alt="">
+        <img class="petal petal-b" src="assets/art/petal.svg" width="26" height="18" alt="">
+        <img class="petal petal-c" src="assets/art/petal.svg" width="26" height="18" alt="">
+      </div>
+      <a class="scroll" href="#picks" aria-label="向下浏览精选内容">
+        <span lang="en" aria-hidden="true">Scroll</span>
+        <span class="scroll-stem" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <section class="frame chapter about" id="about" hidden aria-labelledby="about-heading">
+      <div class="section-title">
+        <h1 id="about-heading">关于我</h1>
+        <span lang="en" aria-hidden="true">About me</span>
+      </div>
+      <div class="about-body">
+        <p>我是小桃，还在读书。</p>
+        <p>喜欢二次元，也喜欢有留白的画面。每次填自我介绍，都会在<span class="together">「兴趣爱好」</span>那一栏停一会儿。</p>
+        <p>性格那一栏倒是写得很快。<span class="together">内 E 外 I。</span></p>
+        <div class="aside">
+          <div class="switch" role="group" aria-label="看看小桃的两面" hidden>
+            <button type="button" data-side="outer" aria-pressed="true">外 <i>I</i></button>
+            <button type="button" data-side="inner" aria-pressed="false">内 <i>E</i></button>
+          </div>
+          <div class="voices" aria-live="polite" aria-atomic="true">
+            <p data-voice="outer">说出口的是「嗨，你好呀。」</p>
+            <p data-voice="inner">心里已经在问「你也追这部番吗？最喜欢哪一集？」</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div id="view" hidden></div>
+  </main>
+  <footer class="frame footer">
+    <div><img src="assets/flower.svg" width="21" height="21" alt="">© <span id="year">2026</span> 小桃</div>
+    <div class="foot-links">
+      <a href="#saved">收藏夹</a>
+      <a href="#credits">摄影署名</a>
+      <button type="button" data-act="theme" class="theme" aria-label="夜间模式" aria-pressed="false"></button>
+    </div>
+    <button type="button" data-act="top" class="back-top">回到顶部 <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></button>
+  </footer>
+  <aside class="player-dock" id="player-dock" aria-label="音乐播放器" hidden></aside>
+  <aside class="focus-pill" id="focus-pill" aria-label="正在计时" hidden></aside>
+  <dialog id="popup" aria-labelledby="dialog-title"></dialog>
+  <dialog id="ask" aria-labelledby="ask-title"></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <audio id="audio" preload="none"></audio>
+</body>
+</html>
