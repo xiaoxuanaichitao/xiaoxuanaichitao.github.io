@@ -28,6 +28,7 @@
         <div class="room-name"><h2>${name}</h2>${I('arrow-up-right','external')}</div>
         <p>${text}</p>
       </a>`).join('')}</div>
+      <a class="desk-shortcut" href="notes/">${I('book')}<span><b>学习区 · 小桃书房</b>AI 与工程第 1～8 课笔记、代码速查手册与离线手机版（支持下载 Android APK）。</span>${I('arrow-up-right')}</a>
       ${T.published?'':`<a class="desk-shortcut" href="#desk">${I('desk')}<span><b>我的书桌</b>写随笔、整理照片，选出首页展示的作品。</span>${I('right')}</a>`}
       ${last?`<div class="next-piece"><span>上次读到</span>${link('journal/'+last.id,last.title)}</div>`:''}
     </div>`;

@@ -58,7 +58,7 @@
   actions.menu=()=>{
     const route=belongs[T.route]||T.route;
     modal(`<div class="sheet-top"><h2 id="dialog-title">小桃的主页</h2>${B('close','close','关闭菜单','autofocus')}</div>
-      <div class="mobile-links">${nav.map(([path,label,en])=>`<a href="#${path}" ${route===path?'aria-current="page"':''}><span>${label}</span><i>${en}</i>${I('arrow-up-right')}</a>`).join('')}</div>
+      <div class="mobile-links">${nav.map(([path,label,en])=>`<a href="#${path}" ${route===path?'aria-current="page"':''}><span>${label}</span><i>${en}</i>${I('arrow-up-right')}</a>`).join('')}<a href="notes/"><span>学习区</span><i>Study Notes</i>${I('arrow-up-right')}</a></div>
       <div class="actions">${link('saved','收藏夹')}${T.published?link('credits','摄影署名'):link('desk','我的书桌')}<button class="bare theme" data-act="theme" aria-label="深色模式"></button></div>`,'menu-sheet');
     setMode();
   };
