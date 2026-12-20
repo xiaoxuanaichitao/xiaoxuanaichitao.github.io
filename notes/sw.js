@@ -1,5 +1,5 @@
 // 由 scripts/sync-notes.mjs 生成
-const version='a2379aeb4159ffdc';
+const version='984b5394aabedd0a';
 const files=[
   "index.html",
   "manifest.webmanifest",
